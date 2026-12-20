@@ -1,0 +1,167 @@
+{
+  "version": "5.5.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "walkable",
+      "points": [
+        [
+          3530.2,
+          719.2
+        ],
+        [
+          3015.0,
+          714.8
+        ],
+        [
+          463.7,
+          739.4
+        ],
+        [
+          463.7,
+          826.8
+        ],
+        [
+          770.6,
+          829.0
+        ],
+        [
+          770.6,
+          2023.3
+        ],
+        [
+          3109.1,
+          2032.3
+        ],
+        [
+          3104.6,
+          822.3
+        ],
+        [
+          3122.6,
+          811.1
+        ],
+        [
+          3530.2,
+          813.4
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "_background_",
+      "points": [
+        [
+          2206.4,
+          1499.0
+        ],
+        [
+          2504.3,
+          1501.2
+        ],
+        [
+          2506.6,
+          1918.0
+        ],
+        [
+          2206.4,
+          1913.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "_background_",
+      "points": [
+        [
+          913.9,
+          822.3
+        ],
+        [
+          1760.6,
+          824.6
+        ],
+        [
+          1760.6,
+          1915.7
+        ],
+        [
+          916.2,
+          1915.7
+        ],
+        [
+          909.4,
+          1286.1
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "_background_",
+      "points": [
+        [
+          2499.8,
+          815.6
+        ],
+        [
+          2504.3,
+          1407.1
+        ],
+        [
+          2204.2,
+          1409.4
+        ],
+        [
+          2201.9,
+          822.3
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "_background_",
+      "points": [
+        [
+          2945.6,
+          806.6
+        ],
+        [
+          2952.3,
+          1920.2
+        ],
+        [
+          2645.4,
+          1920.2
+        ],
+        [
+          2634.2,
+          1485.5
+        ],
+        [
+          2636.5,
+          813.4
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "../images/3_1.jpg",
+  "imageData": null,
+  "imageHeight": 2812,
+  "imageWidth": 4032
+}
